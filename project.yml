@@ -1,0 +1,99 @@
+name: KeyboardSounder
+packages:
+  ZIPFoundation:
+    url: https://github.com/weichsel/ZIPFoundation.git
+    exactVersion: 0.9.21
+
+options:
+  bundleIdPrefix: com.keyboardsounder
+  deploymentTarget:
+    macOS: "14.0"
+  xcodeVersion: "16.0"
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGN_IDENTITY: "-"
+    SWIFT_INCLUDE_PATHS: "$(SRCROOT)/Sources/CAudioAtomics"
+
+targets:
+  KeyboardSounderCore:
+    type: framework
+    platform: macOS
+    sources:
+      - path: Sources/Core
+      - path: Sources/CAudioAtomics/AudioAtomics.c
+      - path: Sources/Resources/SoundPacks
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.keyboardsounder.core
+        DEFINES_MODULE: YES
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_STRICT_CONCURRENCY: complete
+        ENABLE_APP_SANDBOX: NO
+    dependencies:
+      - package: ZIPFoundation
+      - sdk: Carbon.framework
+      - sdk: CoreAudio.framework
+      - sdk: AudioToolbox.framework
+      - sdk: IOKit.framework
+      - sdk: AVFoundation.framework
+      - sdk: AppIntents.framework
+      - sdk: ServiceManagement.framework
+
+  KeyboardSounder:
+    type: application
+    configFiles:
+      Debug: Signing.xcconfig
+      Release: Signing.xcconfig
+    platform: macOS
+    sources:
+      - path: Sources/App
+      - path: Sources/UI
+      - path: Sources/Resources/Assets.xcassets
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.keyboardsounder.app
+        INFOPLIST_FILE: Sources/Resources/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_APP_SANDBOX: NO
+        ENABLE_HARDENED_RUNTIME: NO
+        SWIFT_STRICT_CONCURRENCY: complete
+        LD_RUNPATH_SEARCH_PATHS: "@executable_path/../Frameworks"
+    dependencies:
+      - target: KeyboardSounderCore
+        embed: true
+
+  KeyboardSounderTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: Tests
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_STRICT_CONCURRENCY: complete
+    dependencies:
+      - target: KeyboardSounderCore
+
+schemes:
+  KeyboardSounder:
+    build:
+      targets:
+        KeyboardSounder: all
+        KeyboardSounderTests: [test]
+    test:
+      targets:
+        - KeyboardSounderTests
+  KeyboardSounderTests:
+    build:
+      targets:
+        KeyboardSounderTests: all
+    test:
+      targets:
+        - KeyboardSounderTests

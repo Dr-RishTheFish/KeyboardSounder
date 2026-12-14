@@ -1,0 +1,74 @@
+{
+  "id": "oreo",
+  "name": "Oreo",
+  "subtitle": "Tactile • Deep Thock",
+  "accentHex": "#D4D4D8",
+  "kind": "keyboard",
+  "categories": {
+    "alpha": {
+      "down": [
+        "alpha_down_0.wav",
+        "alpha_down_1.wav",
+        "alpha_down_2.wav",
+        "alpha_down_3.wav"
+      ],
+      "up": [
+        "alpha_up_0.wav",
+        "alpha_up_1.wav",
+        "alpha_up_2.wav",
+        "alpha_up_3.wav"
+      ]
+    },
+    "space": {
+      "down": [
+        "space_down_0.wav",
+        "space_down_1.wav"
+      ],
+      "up": [
+        "space_up_0.wav",
+        "space_up_1.wav"
+      ]
+    },
+    "enter": {
+      "down": [
+        "enter_down_0.wav",
+        "enter_down_1.wav"
+      ],
+      "up": [
+        "enter_up_0.wav",
+        "enter_up_1.wav"
+      ]
+    },
+    "backspace": {
+      "down": [
+        "backspace_down_0.wav",
+        "backspace_down_1.wav"
+      ],
+      "up": [
+        "backspace_up_0.wav",
+        "backspace_up_1.wav"
+      ]
+    },
+    "modifier": {
+      "down": [
+        "modifier_down_0.wav",
+        "modifier_down_1.wav"
+      ],
+      "up": [
+        "modifier_up_0.wav",
+        "modifier_up_1.wav"
+      ]
+    },
+    "capslock": {
+      "down": [
+        "capslock_down_0.wav",
+        "capslock_down_1.wav"
+      ],
+      "up": [
+        "capslock_up_0.wav",
+        "capslock_up_1.wav"
+      ]
+    }
+  },
+  "keyOverrides": {}
+}

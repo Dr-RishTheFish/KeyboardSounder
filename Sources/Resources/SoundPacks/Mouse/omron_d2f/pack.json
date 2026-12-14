@@ -1,0 +1,32 @@
+{
+  "id": "omron_d2f",
+  "name": "Omron D2F",
+  "subtitle": "Crisp Microswitch",
+  "kind": "mouse",
+  "buttons": {
+    "left": {
+      "down": [
+        "left_down.wav"
+      ],
+      "up": [
+        "left_up.wav"
+      ]
+    },
+    "right": {
+      "down": [
+        "right_down.wav"
+      ],
+      "up": [
+        "right_up.wav"
+      ]
+    },
+    "other": {
+      "down": [
+        "other_down.wav"
+      ],
+      "up": [
+        "other_up.wav"
+      ]
+    }
+  }
+}

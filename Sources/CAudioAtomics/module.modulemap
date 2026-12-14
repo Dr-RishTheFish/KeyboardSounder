@@ -1,0 +1,4 @@
+module CAudioAtomics {
+    header "AudioAtomics.h"
+    export *
+}
