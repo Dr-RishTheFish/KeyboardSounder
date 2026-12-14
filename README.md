@@ -79,6 +79,10 @@ open 'keyboardsounder://toggle'
 
 ## Privacy
 
+[Privacy notice and controls](https://keyboard-sounder.vercel.app/notices.html#privacy) · [Third-party notices and demo credits](THIRD_PARTY_NOTICES.md)
+
+Muting audio leaves input monitoring and aggregate counting active. Quit the app to stop monitoring or revoke Input Monitoring in macOS settings. Use **Stats → Reset All Stats** to clear counts.
+
 Keyboard Sounder uses a listen-only macOS event tap to match physical keys and buttons to sounds. It skips events while Secure Event Input is active. The **Stats** tab uses local counts, typing speed, and profile usage. Typed text is never saved. The microphone mute rule checks device activity without recording audio.
 
 ## Troubleshoot
@@ -86,6 +90,10 @@ Keyboard Sounder uses a listen-only macOS event tap to match physical keys and b
 **Test Key works, but typing is silent.** Check Input Monitoring for the copy of KeyboardSounder you launched. If you rebuilt the app and the switch is already on, remove the old entry and add the current app. Reopen it and check the status pill for a mute rule.
 
 **A ZIP fails to import.** Extract it and select the pack's `config.json` directly. Check that the referenced recordings are present and that you chose the matching keyboard or mouse importer.
+
+## Rights and reuse
+
+This is a public source repository with no general open-source license for the original project. Third-party licenses cover only their respective materials. For reuse inquiries, contact [Rishab Ohri](https://www.linkedin.com/in/rishab-ohri-7a053b227/).
 
 ## Development
 

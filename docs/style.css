@@ -720,3 +720,11 @@ details a {
   .support h3 {font-size:21px}
   .support a {font-size:14px;padding:12px 15px}
 }
+footer {flex-wrap:wrap; gap:16px}
+.notices main {width:min(88%, 740px);margin:50px auto 100px; overflow-wrap:anywhere}
+.notices h1 {font-size:clamp(42px,7vw,78px)}
+.notices h2 {font-size:clamp(24px,4vw,32px);margin:44px 0 16px;letter-spacing:-.04em;scroll-margin-top:28px}
+.notices p,.notices li {line-height:1.75;color:#484540}
+.notices li {margin-bottom:12px}
+.notices main a,.credits {text-decoration:underline;text-underline-offset:3px;color:#953713}
+.credits {display:block;margin-top:15px;font-size:14px}
