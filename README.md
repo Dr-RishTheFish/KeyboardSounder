@@ -93,7 +93,7 @@ Keyboard Sounder uses a listen-only macOS event tap to match physical keys and b
 
 ## Rights and reuse
 
-This is a public source repository with no general open-source license for the original project. Third-party licenses cover only their respective materials. For reuse inquiries, contact [Rishab Ohri](https://www.linkedin.com/in/rishab-ohri-7a053b227/).
+This is a public source repository. Keyboard Sounder’s original source code is licensed under the MIT License. Third-party assets, fonts, sound recordings, and dependencies retain their respective licenses. Third-party licenses cover only their respective materials. For reuse inquiries, contact [Rishab Ohri](https://www.linkedin.com/in/rishab-ohri-7a053b227/).
 
 ## Development
 
