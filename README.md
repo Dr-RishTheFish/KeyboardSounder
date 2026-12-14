@@ -2,6 +2,8 @@
 
 # Keyboard Sounder
 
+[**Try the interactive demo**](https://keyboard-sounder.vercel.app/) · [Watch the 24-second video](https://youtu.be/_Nh3zIWA0zQ) · [Subscribe on YouTube](https://www.youtube.com/@idkllm?sub_confirmation=1)
+
 Give your Mac keyboard a different sound. Pick a switch in the menu bar, drag the **Tone & Pitch** pad, and hear the change as you type. Mouse clicks have their own sound profile.
 
 **[Build on macOS](#build-on-macos) · [Import a sound pack](#import-a-sound-pack) · [Automate](#automate) · [Troubleshoot](#troubleshoot)**
